@@ -1,0 +1,8 @@
+<h2>{{ object.title }}</h2>
+<p>{{ object.description }}</p>
+<p>Выполнено: {{ object.done }}</p>
+<p>Срок: {{ object.due_date }}</p>
+
+<a href="{% url 'task_edit' object.id %}">Редактировать</a>
+<a href="{% url 'task_delete' object.id %}">Удалить</a>
+<a href="{% url 'task_list' %}">Назад</a>
